@@ -7,7 +7,7 @@ PSQL="psql --username=freecodecamp --dbname=salon -t --no-align -c"
 echo -e "\n\n~~~~~ MY SALON ~~~~~"
 echo -e "\nWelcome to My Salon, how can I help you?"
 SERVICES=$($PSQL "SELECT service_id, name FROM services ORDER BY service_id")
-echo -e "\n1) cut \n2) color \n3) perm \n4) style \n5) trim"
+echo -e "\n1) cut \n2) color \n3) perm \n4) style \n5) trim" 
 
 read SERVICE_ID_SELECTED
 
